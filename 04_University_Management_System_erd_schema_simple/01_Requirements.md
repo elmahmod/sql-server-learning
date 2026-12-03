@@ -47,7 +47,7 @@ The goal is to practice conceptual database design (ERD) and convert it into a r
 
 ## 05. Student Cards
 
-- Each student may have at most one student card.
+- Each student must have exactly one student card.
 - Each student card must belong to exactly one student.
 - Each card has a unique ID, an issue date, and an expiration date.
 
@@ -91,3 +91,9 @@ The goal is to practice conceptual database design (ERD) and convert it into a r
 **Workflow:** Requirements → ERD → Relational Schema → Sample Data
 
 **Approach:** Build small, verify, then extend.
+
+- **At most → Maximum**
+    
+- **At least → Minimum**
+    
+- **Exactly → Minimum = Maximum**
