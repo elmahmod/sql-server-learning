@@ -1,0 +1,4 @@
+USE DB;
+GO
+
+DROP TABLE test;
