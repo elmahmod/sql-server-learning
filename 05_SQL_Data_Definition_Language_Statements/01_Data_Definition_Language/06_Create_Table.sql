@@ -1,0 +1,28 @@
+USE DB;
+GO
+
+
+CREATE TABLE Students
+(
+	ID INT NOT NULL,
+	Name NVARCHAR(50) NOT NULL,
+	Age INT NOT NULL,
+	Phone NVARCHAR(10) NULL,
+	PRIMARY KEY (ID)
+);
+
+
+CREATE TABLE Employees
+(
+    EmployeeId INT NOT NULL,
+    FullName NVARCHAR(100) NOT NULL,
+    Age TINYINT NOT NULL,
+    Salary DECIMAL(10, 2) NULL,
+    Phone VARCHAR(20) NULL,
+    BirthDate DATE NULL,
+    IsActive BIT NOT NULL,
+    CreatedAt DATETIME2(0) NOT NULL,
+    ProfilePicture VARBINARY(MAX) NOT NULL,
+
+    PRIMARY KEY (EmployeeId)
+);
