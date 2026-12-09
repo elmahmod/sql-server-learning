@@ -1,0 +1,5 @@
+USE DB;
+GO
+
+ALTER TABLE employees
+ALTER COLUMN Salary DECIMAL(10, 1) NOT NULL;
