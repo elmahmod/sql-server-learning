@@ -1,0 +1,5 @@
+USE DB;
+GO
+
+ALTER TABLE employees
+DROP COLUMN Phone;
